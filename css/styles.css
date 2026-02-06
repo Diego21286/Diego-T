@@ -1,0 +1,121 @@
+/* =========================
+   Variables de diseño (tema)
+   ========================= */
+:root {
+  --color-primary: #2563eb;
+  --color-bg: #f3f4f6;
+  --color-card: #ffffff;
+  --color-text: #111827;
+  --color-muted: #6b7280;
+
+  --radius: 12px;
+  --shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Reset mínimo + base
+   ========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* =========================
+   Layout general
+   ========================= */
+.container {
+  min-height: 100vh;       /* ocupa altura completa */
+  display: flex;           /* flexbox para centrar */
+  align-items: center;     /* centra vertical */
+  justify-content: center; /* centra horizontal */
+  padding: 24px;           /* aire en pantallas chicas */
+}
+
+/* =========================
+   Componente: Card
+   ========================= */
+.card {
+  width: 100%;
+  max-width: 320px;
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  text-align: center;
+}
+
+.card__avatar {
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 13px;
+}
+
+.card__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 16px;
+  object-fit: cover;
+}
+
+
+.card__name {
+  margin: 0;
+  font-size: 22px;
+}
+
+.card__role {
+  margin: 6px 0 14px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+/* =========================
+   Componente: Chips (lista)
+   ========================= */
+.chips {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.chips__item {
+  background: var(--color-primary);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+/* =========================
+   Componente: Button
+   ========================= */
+.btn {
+  border: 0;
+  background: var(--color-primary);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(0.92);
+}
+
+.btn:focus {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}

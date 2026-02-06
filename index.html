@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta base: caracteres + responsive -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título (para pestaña/SEO básico) -->
+  <title>Tarjeta de Perfil | Portafolio</title>
+
+  <!-- Estilos del proyecto -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!--
+    main: contenido principal.
+    container: centra el componente en pantalla y agrega padding.
+  -->
+  <main class="container">
+    <!--
+      article: bloque independiente (componente).
+      card: tarjeta reutilizable.
+    -->
+    <article class="card" aria-label="Tarjeta de perfil">
+      <!--
+        Avatar:
+        - placeholder por ahora (después podés poner tu foto en /assets)
+        - alt describe la imagen (accesibilidad)
+        - width/height reservan espacio y evitan saltos visuales
+      -->
+      <img
+        class="card__avatar"
+        src="assets/avatar de perfil.png"
+        alt="Foto de perfil!"
+        width="120"
+        height="120"
+      />
+
+      <!-- Nombre y rol -->
+      <h1 class="card__name">Diego Texeira</h1>
+      <p class="card__role">Full Stack Jr</p>
+
+      <!-- Lista de habilidades (semántico: lista) -->
+      <ul class="chips" aria-label="Habilidades">
+        <li class="chips__item">HTML</li>
+        <li class="chips__item">CSS</li>
+        <li class="chips__item">JavaScript</li>
+      </ul>
+
+      <!--
+        type="button" evita comportamiento de submit accidental
+        cuando más adelante agreguemos formulario.
+      -->
+      <button class="btn" id="btn-contacto" type="button">
+        Contactar
+      </button>
+    </article>
+  </main>
+
+  <!-- JavaScript del proyecto -->
+  <script src="js/main.js"></script>
+</body>
+</html>
